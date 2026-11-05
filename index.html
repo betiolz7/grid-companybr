@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid Company — Audiovisual & Marketing</title>
+  <meta name="description" content="Grid Company é uma agência de audiovisual e marketing: produção de vídeo, fotografia, social media, tráfego pago e branding para marcas que querem ser vistas.">
+  <meta property="og:title" content="Grid Company — Audiovisual & Marketing">
+  <meta property="og:description" content="Agência de audiovisual e marketing. Ideias em movimento que vendem.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo-grid.jpeg">
+  <meta name="theme-color" content="#3C58F9">
+  <link rel="icon" type="image/png" href="img/logo-grid-mark.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="topo">
+    <div class="container site-header__inner">
+      <a href="#topo" class="brand" aria-label="Grid Company — início">
+        
+        <span class="brand__name">GRID<span>COMPANY</span></span>
+      </a>
+
+      <nav class="site-header__nav" aria-label="Principal">
+        <a href="#servicos" class="h-letter">Serviços</a>
+        <a href="#projetos" class="h-letter">Projetos</a>
+        <a href="#equipe" class="h-letter">Equipe</a>
+        <a href="#contato" class="h-letter">Contato</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a href="https://wa.me/5516997516125?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Grid%20Company" target="_blank" rel="noopener" class="icon-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" class="icon-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-open>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MENU OVERLAY ============ -->
+  <div class="menu-overlay" aria-hidden="true">
+    <div class="container">
+      <div class="menu-overlay__top">
+        <a href="#topo" class="brand brand--static" data-menu-close>
+          <img src="img/logo-grid-mark-dark.png" alt="" class="brand__mark">
+          <span class="brand__name">GRID<span>COMPANY</span></span>
+        </a>
+        <button class="menu-close" type="button" aria-label="Fechar menu" data-menu-close>
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <table class="info-row">
+        <tr>
+          <td><a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" class="hover-opacity">@GRID.COMPANYBR</a></td>
+          <td class="font-serif">'26</td>
+          <td>AUDIOVISUAL_&amp;_MARKETING</td>
+          <td>RP/SP_BRASIL</td>
+        </tr>
+      </table>
+
+      <ul class="menu-overlay__links">
+        <li><a href="#topo" data-menu-close>Home</a></li>
+        <li><a href="#servicos" data-menu-close>Serviços</a></li>
+        <li><a href="#projetos" data-menu-close>Projetos</a></li>
+        <li><a href="#equipe" data-menu-close>Equipe</a></li>
+        <li><a href="#contato" data-menu-close>Contato</a></li>
+      </ul>
+
+      <div class="menu-overlay__social">
+        <a href="https://wa.me/5516997516125?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Grid%20Company" target="_blank" rel="noopener" class="hover-opacity"><i class="fa-brands fa-whatsapp"></i> (16) 99751-6125</a>
+        <a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" class="hover-opacity"><i class="fa-brands fa-instagram"></i> @grid.companybr</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO (banner-home) ============ -->
+    <section class="hero" data-header="light">
+      <div class="hero__row hero__row--1" data-hero="-1" data-base="-4">
+        <span class="hero__word hero__word--sans">IDEIAS</span>
+      </div>
+      <div class="hero__row hero__row--2" data-hero="1" data-base="-14">
+        <span class="hero__word hero__word--serif">em movimento</span>
+      </div>
+      <div class="hero__row hero__row--3" data-hero="-1" data-base="8">
+        <span class="hero__word hero__word--sans">QUE VENDEM</span>
+      </div>
+
+      <div class="hero__frame" aria-hidden="true">
+        <div class="viewfinder">
+          <video class="viewfinder__video" src="img/video-home-web.mp4" poster="img/video-home-poster.jpg" autoplay muted loop playsinline preload="auto" data-hero-video></video>
+        </div>
+        <p class="hero__phrase">audiovisual<br>&amp; marketing_</p>
+      </div>
+
+      <a href="#quem-somos" class="hero__scroll" aria-label="Rolar para baixo">
+        <span>role</span><i class="fa-solid fa-arrow-down-long"></i>
+      </a>
+    </section>
+
+    <!-- ============ QUEM SOMOS ============ -->
+    <section class="about" id="quem-somos" data-header="dark">
+      <div class="about__frase">
+        <h2 data-fx="slideDown" data-v="100" data-p="50">somos uma agência especializada em</h2>
+        <h1 data-fx="slideUp" data-v="50" data-p="30">Audiovisual <span>&amp;</span> Marketing</h1>
+      </div>
+
+      <div class="about__rodape" id="servicos">
+        <a href="#audiovisual" class="service-link">
+          <span class="service-link__num">01</span>
+          <span class="service-link__name">Audiovisual</span>
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+        <a href="#marketing" class="service-link">
+          <span class="service-link__num">02</span>
+          <span class="service-link__name">Marketing</span>
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+        <a href="#marketing" class="service-link">
+          <span class="service-link__num">03</span>
+          <span class="service-link__name">Branding</span>
+          <i class="fa-solid fa-arrow-right-long"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ AUDIOVISUAL (eventos) ============ -->
+    <section class="audiovisual" id="audiovisual" data-header="light">
+      <div class="audiovisual__panel" data-fx="slideUp" data-v="10" data-p="10">
+        <div class="big-title">
+          <h2 class="big-title__text" data-fx="slideLeft" data-v="25" data-p="80">Audiovisual<span>_</span></h2>
+        </div>
+
+        <div class="container lista-itens" id="projetos">
+
+          <!-- As artes dos cards (.arte) são feitas em CSS. Para usar foto real: troque o <div class="arte ..."> por <img src="..." alt="..."> -->
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--filme" aria-hidden="true">
+                <div class="filme__cena"><span class="filme__sol"></span><span class="filme__horizonte"></span><span class="filme__titulo">sua marca,<br><em>em filme.</em></span></div>
+                <span class="filme__barra filme__barra--top"></span><span class="filme__barra filme__barra--bot"></span>
+                <span class="visor visor--tl"></span><span class="visor visor--tr"></span><span class="visor visor--bl"></span><span class="visor visor--br"></span>
+                <span class="filme__rec"><i></i>REC</span><span class="filme__tc">4K · 24FPS</span>
+                <span class="filme__progresso"><i></i></span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title hover-opacity" data-fx="slideLeft" data-v="30" data-p="20">
+              <span class="item__num">01</span>
+              <h3>Filme<br>institucional</h3>
+              <p>Roteiro, captação e edição que contam a história da sua marca.</p>
+            </a>
+          </article>
+
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--evento" aria-hidden="true">
+                <span class="evento__luz evento__luz--1"></span><span class="evento__luz evento__luz--2"></span><span class="evento__luz evento__luz--3"></span>
+                <span class="evento__palco"></span><span class="evento__publico"></span>
+                <span class="evento__live"><i></i>AO VIVO</span>
+                <span class="evento__coracao" style="--x:72%;--d:0s"><i class="fa-solid fa-heart"></i></span>
+                <span class="evento__coracao" style="--x:82%;--d:1.2s"><i class="fa-solid fa-heart"></i></span>
+                <span class="evento__coracao" style="--x:77%;--d:2.4s"><i class="fa-solid fa-heart"></i></span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title hover-opacity" data-fx="slideLeft" data-v="30" data-p="20">
+              <span class="item__num">02</span>
+              <h3>Cobertura<br>de eventos</h3>
+              <p>Aftermovie, fotos e conteúdo em tempo real para as redes.</p>
+            </a>
+          </article>
+
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--reels" aria-hidden="true">
+                <span class="reels-arte__fone" style="--r:-12deg;--x:-62%"><img src="img/poster-dra-natalia.jpg" alt="" loading="lazy"></span>
+                <span class="reels-arte__fone" style="--r:12deg;--x:62%"><img src="img/poster-kodalabs.jpg" alt="" loading="lazy"></span>
+                <span class="reels-arte__fone reels-arte__fone--centro" style="--r:0deg;--x:0%"><img src="img/poster-sinc.jpg" alt="" loading="lazy"><i class="fa-solid fa-play"></i></span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title hover-opacity" data-fx="slideLeft" data-v="30" data-p="20">
+              <span class="item__num">03</span>
+              <h3>Reels &amp;<br>conteúdo</h3>
+              <p>Vídeos verticais pensados para reter, engajar e converter.</p>
+            </a>
+          </article>
+
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--produto" aria-hidden="true">
+                <span class="produto__spot"></span>
+                <span class="produto__base"></span>
+                <span class="produto__sombra"></span>
+                <span class="produto__item"><b>GRID</b><small>co.</small></span>
+                <span class="produto__foco"></span>
+                <span class="produto__info">ISO 100 · f/2.8 · 1/125</span>
+                <span class="produto__flash"></span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title hover-opacity" data-fx="slideLeft" data-v="30" data-p="20">
+              <span class="item__num">04</span>
+              <h3>Fotografia<br>de produto</h3>
+              <p>Imagens que valorizam o produto no feed, no site e no PDV.</p>
+            </a>
+          </article>
+
+          <!-- ===== Reels: para trocar o destino do Instagram, edite o href de cada .reel-card__insta ===== -->
+          <div class="reels" id="reels">
+            <div class="reels__head" data-fx="slideUp" data-v="40" data-p="20">
+              <span class="item__num">em movimento</span>
+              <h3 class="reels__title">Reels que<br>fizemos_</h3>
+            </div>
+
+            <div class="reels__grid">
+              <article class="reel-card" data-fx="slideUp" data-v="20" data-p="25">
+                <div class="reel-card__frame">
+                  <video src="videos/web/dra-natalia.mp4" poster="img/poster-dra-natalia.jpg" muted loop playsinline preload="none" data-reel aria-label="Reel para Dra. Natália Tavares"></video>
+                  <button class="reel-card__btn reel-card__som" type="button" data-reel-sound aria-label="Ativar som" aria-pressed="false">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                  </button>
+                  <a class="reel-card__btn reel-card__insta" href="https://www.instagram.com/reel/DezWYFex0b5/" target="_blank" rel="noopener" aria-label="Ver no Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </div>
+                <p class="reel-card__nome">Dra. Natália Tavares</p>
+              </article>
+
+              <article class="reel-card" data-fx="slideUp" data-v="35" data-p="30">
+                <div class="reel-card__frame">
+                  <video src="videos/web/sinc.mp4" poster="img/poster-sinc.jpg" muted loop playsinline preload="none" data-reel aria-label="Reel para SINC Fotografia"></video>
+                  <button class="reel-card__btn reel-card__som" type="button" data-reel-sound aria-label="Ativar som" aria-pressed="false">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                  </button>
+                  <a class="reel-card__btn reel-card__insta" href="https://www.instagram.com/reel/DfC3oQgxyyX/" target="_blank" rel="noopener" aria-label="Ver no Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </div>
+                <p class="reel-card__nome">SINC Fotografia</p>
+              </article>
+
+              <article class="reel-card" data-fx="slideUp" data-v="50" data-p="35">
+                <div class="reel-card__frame">
+                  <video src="videos/web/kodalabs.mp4" poster="img/poster-kodalabs.jpg" muted loop playsinline preload="none" data-reel aria-label="Reel para Koda Labs"></video>
+                  <button class="reel-card__btn reel-card__som" type="button" data-reel-sound aria-label="Ativar som" aria-pressed="false">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                  </button>
+                  <a class="reel-card__btn reel-card__insta" href="https://www.instagram.com/reel/DexEq81s8cs/" target="_blank" rel="noopener" aria-label="Ver no Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </div>
+                <p class="reel-card__nome">Koda Labs</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="text-center" data-fx="slideUp" data-v="100" data-p="10">
+            <a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" class="ver-todos h-letter">VER TODOS OS PROJETOS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARKETING (tailor made) ============ -->
+    <section class="marketing" id="marketing" data-header="dark">
+      <div class="marketing__panel">
+        <div class="big-title big-title--dark">
+          <h2 class="big-title__text big-title__text--serif" data-fx="slideRight" data-v="20" data-p="80">Marketing<span>_</span></h2>
+        </div>
+
+        <div class="container lista-itens">
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--social" aria-hidden="true">
+                <div class="social__fone"><div class="social__topo"><b>@suamarca</b><i class="fa-solid fa-bars"></i></div><div class="social__feed"><img src="img/carrosseis/grid/1.jpg" alt="" loading="lazy"><img src="img/carrosseis/pro-carpentry/1.jpg" alt="" loading="lazy"><img src="img/carrosseis/jdle/1.jpg" alt="" loading="lazy"><img src="img/carrosseis/grid/2.jpg" alt="" loading="lazy"><img src="img/carrosseis/pro-carpentry/3.jpg" alt="" loading="lazy"><img src="img/carrosseis/jdle/2.jpg" alt="" loading="lazy"><img src="img/carrosseis/grid/3.jpg" alt="" loading="lazy"><img src="img/carrosseis/pro-carpentry/2.jpg" alt="" loading="lazy"><img src="img/carrosseis/jdle/4.jpg" alt="" loading="lazy"></div></div>
+                <span class="social__notif social__notif--1"><i class="fa-solid fa-heart"></i> curtiu seu post</span>
+                <span class="social__notif social__notif--2"><i class="fa-solid fa-user-plus"></i> novo seguidor</span>
+                <span class="social__notif social__notif--3"><i class="fa-solid fa-comment"></i> comentou</span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title item__title--upper" data-fx="slideLeft" data-v="30" data-p="20">
+              <h3>Gestão de redes sociais</h3>
+            </a>
+          </article>
+
+          <article class="item item--reverse">
+            <a href="#contato" class="item__title item__title--upper item__title--end" data-fx="slideRight" data-v="30" data-p="20">
+              <h3>Tráfego pago &amp; performance</h3>
+            </a>
+            <a href="#contato" class="thumbnail" data-fx="slideLeft" data-v="30" data-p="20">
+              <div class="arte arte--trafego" aria-hidden="true">
+                <div class="trafego__painel">
+                  <div class="trafego__head"><span>Campanhas</span><span class="trafego__tag"><i></i>ativo</span></div>
+                  <svg class="trafego__grafico" viewBox="0 0 300 140" preserveAspectRatio="none">
+                    <defs><linearGradient id="trafegoArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3370fe" stop-opacity=".35"/><stop offset="1" stop-color="#3370fe" stop-opacity="0"/></linearGradient></defs>
+                    <path class="trafego__area" d="M0 120 L40 108 L80 112 L120 86 L160 90 L200 58 L240 46 L300 14 L300 140 L0 140 Z" fill="url(#trafegoArea)"/>
+                    <path class="trafego__linha" d="M0 120 L40 108 L80 112 L120 86 L160 90 L200 58 L240 46 L300 14" fill="none" stroke="#3c58f9" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" pathLength="1" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                  <div class="trafego__barras"><i style="--h:30%;--d:0s"></i><i style="--h:45%;--d:.1s"></i><i style="--h:38%;--d:.2s"></i><i style="--h:60%;--d:.3s"></i><i style="--h:72%;--d:.4s"></i><i style="--h:88%;--d:.5s"></i></div>
+                </div>
+                <span class="trafego__chip trafego__chip--1"><i class="fa-solid fa-arrow-trend-up"></i> alcance</span>
+                <span class="trafego__chip trafego__chip--2"><i class="fa-solid fa-arrow-pointer"></i> cliques</span>
+                <span class="trafego__chip trafego__chip--3"><i class="fa-solid fa-cart-shopping"></i> vendas</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="item">
+            <a href="#contato" class="thumbnail" data-fx="slideRight" data-v="30" data-p="20">
+              <div class="arte arte--estrategia" aria-hidden="true">
+                <div class="funil">
+                  <span class="funil__nivel" style="--w:100%;--d:0s">atração</span>
+                  <span class="funil__nivel" style="--w:78%;--d:.25s">consideração</span>
+                  <span class="funil__nivel" style="--w:56%;--d:.5s">conversão</span>
+                  <span class="funil__nivel funil__nivel--fim" style="--w:34%;--d:.75s"><i class="fa-solid fa-bullseye"></i></span>
+                </div>
+                <span class="estrategia__nota estrategia__nota--1">público</span>
+                <span class="estrategia__nota estrategia__nota--2">tom de voz</span>
+                <span class="estrategia__nota estrategia__nota--3">metas</span>
+              </div>
+            </a>
+            <a href="#contato" class="item__title item__title--upper" data-fx="slideLeft" data-v="30" data-p="20">
+              <h3>Estratégia &amp; posicionamento</h3>
+            </a>
+          </article>
+
+          <article class="item item--reverse">
+            <a href="#contato" class="item__title item__title--upper item__title--end" data-fx="slideRight" data-v="30" data-p="20">
+              <h3>Branding &amp; identidade visual</h3>
+            </a>
+            <a href="#contato" class="thumbnail" data-fx="slideLeft" data-v="30" data-p="20">
+              <div class="arte arte--branding" aria-hidden="true">
+                <div class="branding__logos"><img src="img/clientes/wargrip.png" alt="" loading="lazy" style="--i:0"><img src="img/clientes/koda-labs.png" alt="" loading="lazy" style="--i:1"><img src="img/clientes/igreen-energy.png" alt="" loading="lazy" style="--i:2"><img src="img/clientes/pro-carpentry.png" alt="" loading="lazy" style="--i:3"><img src="img/clientes/jdle.png" alt="" loading="lazy" style="--i:4"><img src="img/clientes/dra-natalia-tavares.png" alt="" loading="lazy" style="--i:5"><img src="img/clientes/sinc-fotografia.png" alt="" loading="lazy" style="--i:6"><img src="img/clientes/alem-da-portaria.png" alt="" loading="lazy" style="--i:7"></div>
+                <div class="branding__guia">
+                  <span class="branding__aa">Aa</span>
+                  <span class="branding__cores"><i style="--c:#3370fe"></i><i style="--c:#4148f1"></i><i style="--c:#050507"></i><i style="--c:#eeeef1"></i></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- ===== Carrosséis: imagens em img/carrosseis/<cliente>/1.jpg, 2.jpg... ===== -->
+          <div class="carrosseis" id="carrosseis">
+            <div class="reels__head" data-fx="slideUp" data-v="40" data-p="20">
+              <span class="item__num">feito para o feed</span>
+              <h3 class="reels__title">Carrosséis<br>que criamos_</h3>
+            </div>
+            <div class="carrosseis__grid">
+              <article class="carrossel" data-carrossel data-fx="slideUp" data-v="20" data-p="25">
+                <div class="carrossel__frame">
+                  <div class="carrossel__track" tabindex="0" aria-label="Carrossel Grid Company">
+                    <img src="img/carrosseis/grid/1.jpg" alt="Grid Company — slide 1 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/grid/2.jpg" alt="Grid Company — slide 2 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/grid/3.jpg" alt="Grid Company — slide 3 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/grid/4.jpg" alt="Grid Company — slide 4 de 4" loading="lazy" draggable="false">
+                  </div>
+                  <button class="carrossel__seta carrossel__seta--prev" type="button" aria-label="Slide anterior" data-prev><i class="fa-solid fa-arrow-left"></i></button>
+                  <button class="carrossel__seta carrossel__seta--next" type="button" aria-label="Próximo slide" data-next><i class="fa-solid fa-arrow-right"></i></button>
+                  <span class="carrossel__contador" data-contador>1/4</span>
+                </div>
+                <div class="carrossel__dots" data-dots><button type="button" aria-label="Slide 1" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button></div>
+                <p class="carrossel__nome">Grid Company <span>— O começo de tudo</span></p>
+              </article>
+              <article class="carrossel" data-carrossel data-fx="slideUp" data-v="35" data-p="30">
+                <div class="carrossel__frame">
+                  <div class="carrossel__track" tabindex="0" aria-label="Carrossel Pro Carpentry">
+                    <img src="img/carrosseis/pro-carpentry/1.jpg" alt="Pro Carpentry — slide 1 de 6" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/pro-carpentry/2.jpg" alt="Pro Carpentry — slide 2 de 6" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/pro-carpentry/3.jpg" alt="Pro Carpentry — slide 3 de 6" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/pro-carpentry/4.jpg" alt="Pro Carpentry — slide 4 de 6" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/pro-carpentry/5.jpg" alt="Pro Carpentry — slide 5 de 6" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/pro-carpentry/6.jpg" alt="Pro Carpentry — slide 6 de 6" loading="lazy" draggable="false">
+                  </div>
+                  <button class="carrossel__seta carrossel__seta--prev" type="button" aria-label="Slide anterior" data-prev><i class="fa-solid fa-arrow-left"></i></button>
+                  <button class="carrossel__seta carrossel__seta--next" type="button" aria-label="Próximo slide" data-next><i class="fa-solid fa-arrow-right"></i></button>
+                  <span class="carrossel__contador" data-contador>1/6</span>
+                </div>
+                <div class="carrossel__dots" data-dots><button type="button" aria-label="Slide 1" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button><button type="button" aria-label="Slide 5"></button><button type="button" aria-label="Slide 6"></button></div>
+                <p class="carrossel__nome">Pro Carpentry <span>— Who we are</span></p>
+              </article>
+              <article class="carrossel" data-carrossel data-fx="slideUp" data-v="50" data-p="35">
+                <div class="carrossel__frame">
+                  <div class="carrossel__track" tabindex="0" aria-label="Carrossel JDLE">
+                    <img src="img/carrosseis/jdle/1.jpg" alt="JDLE — slide 1 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/jdle/2.jpg" alt="JDLE — slide 2 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/jdle/3.jpg" alt="JDLE — slide 3 de 4" loading="lazy" draggable="false">
+                    <img src="img/carrosseis/jdle/4.jpg" alt="JDLE — slide 4 de 4" loading="lazy" draggable="false">
+                  </div>
+                  <button class="carrossel__seta carrossel__seta--prev" type="button" aria-label="Slide anterior" data-prev><i class="fa-solid fa-arrow-left"></i></button>
+                  <button class="carrossel__seta carrossel__seta--next" type="button" aria-label="Próximo slide" data-next><i class="fa-solid fa-arrow-right"></i></button>
+                  <span class="carrossel__contador" data-contador>1/4</span>
+                </div>
+                <div class="carrossel__dots" data-dots><button type="button" aria-label="Slide 1" aria-current="true"></button><button type="button" aria-label="Slide 2"></button><button type="button" aria-label="Slide 3"></button><button type="button" aria-label="Slide 4"></button></div>
+                <p class="carrossel__nome">JDLE <span>— Quem somos</span></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="text-center" data-fx="slideUp" data-v="100" data-p="10">
+            <a href="#contato" class="ver-todos ver-todos--dark h-letter">QUERO UM PLANO PARA MINHA MARCA</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MANIFESTO (agência campeã — texto fixo) ============ -->
+    <section class="manifesto" data-header="light">
+      <div class="manifesto__sticky">
+        <div class="manifesto__texto">
+          <p class="manifesto__kicker"><i class="rec-dot"></i> GRID_COMPANY</p>
+          <h2>NÃO FAZEMOS SÓ CONTEÚDO.<br>CRIAMOS <em>presença</em><br>QUE VIRA RESULTADO.</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NÚMEROS (exp-eventos) ============ -->
+    <!-- ATENÇÃO: números provisórios — substitua pelos dados reais da Grid -->
+    <section class="numeros" data-header="dark">
+      <div class="container">
+        <h2 class="numeros__titulo" data-fx="slideUp" data-v="40" data-p="30">EXP.<br>EM AUDIOVISUAL<br>&amp; MARKETING <i class="fa-solid fa-earth-americas"></i></h2>
+
+        <div class="numeros__grid">
+          <div class="numero" data-fx="slideUp" data-v="30" data-p="25">
+            <h3>+<span data-count="120">0</span></h3>
+            <p>Vídeos produzidos<br>e entregues</p>
+          </div>
+          <div class="numero" data-fx="slideUp" data-v="30" data-p="35">
+            <h3>+<span data-count="30">0</span></h3>
+            <p>Marcas atendidas<br>pelo Brasil</p>
+          </div>
+          <div class="numero" data-fx="slideUp" data-v="30" data-p="45">
+            <h3>+<span data-count="5">0</span>M</h3>
+            <p>Visualizações geradas<br>nas redes</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPE ============ -->
+    <!-- Enquadramento de cada foto: --pos = ponto do rosto (x y), --zoom = aproximação -->
+    <section class="equipe" id="equipe" data-header="dark">
+      <div class="equipe__panel">
+        <div class="big-title big-title--dark">
+          <h2 class="big-title__text big-title__text--serif" data-fx="slideLeft" data-v="20" data-p="80">Equipe<span>_</span></h2>
+        </div>
+
+        <div class="container">
+          <p class="equipe__intro" data-fx="slideUp" data-v="60" data-p="25">as pessoas por trás de cada frame,<br>cada post e cada resultado.</p>
+
+          <div class="equipe__grid">
+            <article class="membro" data-fx="slideUp" data-v="20" data-p="30">
+              <figure class="membro__foto">
+                <img src="img/gabrielbetiol.jpeg" alt="Gabriel Betiol" loading="lazy" style="--pos: 47% 37%; --zoom: 2.6">
+              </figure>
+              <span class="membro__num">01</span>
+              <h3 class="membro__nome">Gabriel<br>Betiol</h3>
+            </article>
+
+            <article class="membro" data-fx="slideUp" data-v="20" data-p="40">
+              <figure class="membro__foto">
+                <img src="img/adryan.jpeg" alt="Adryan Cordeiro" loading="lazy" style="--pos: 50% 42%; --zoom: 1.1">
+              </figure>
+              <span class="membro__num">02</span>
+              <h3 class="membro__nome">Adryan<br>Cordeiro</h3>
+            </article>
+
+            <article class="membro" data-fx="slideUp" data-v="20" data-p="50">
+              <figure class="membro__foto">
+                <img src="img/kallebe.jpeg" alt="Kallebe Oliveira" loading="lazy" style="--pos: 50% 45%; --zoom: 1.2">
+              </figure>
+              <span class="membro__num">03</span>
+              <h3 class="membro__nome">Kallebe<br>Oliveira</h3>
+            </article>
+
+            <article class="membro" data-fx="slideUp" data-v="20" data-p="60">
+              <figure class="membro__foto">
+                <img src="img/matheus.jpeg" alt="Matheus Tavares" loading="lazy" style="--pos: 52% 25%; --zoom: 2.3">
+              </figure>
+              <span class="membro__num">04</span>
+              <h3 class="membro__nome">Matheus<br>Tavares</h3>
+            </article>
+
+            <article class="membro" data-fx="slideUp" data-v="20" data-p="70">
+              <figure class="membro__foto">
+                <img src="img/santiago.jpeg" alt="Santiago Zorzetto" loading="lazy" style="--pos: 48% 26%; --zoom: 2.7">
+              </figure>
+              <span class="membro__num">05</span>
+              <h3 class="membro__nome">Santiago<br>Zorzetto</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARCAS (marcas-confiam) ============ -->
+    <section class="marcas" data-header="light">
+      <div class="marcas__panel">
+        <div class="container">
+          <h2 class="marcas__titulo" data-fx="slideUp" data-v="40" data-p="25">MARCAS QUE CONFIAM NA GRID<span>_</span></h2>
+
+          <!-- Logos em branco com fundo transparente ficam em img/clientes/.
+               CSG está em texto (o arquivo original é uma arte 3D). -->
+          <div class="marcas__grid">
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="20" data-o="0">
+              <img src="img/clientes/wargrip.png" alt="Wargrip Brasil" loading="lazy" style="height: 54%">
+              <small class="logo-cliente__nome">Wargrip Brasil</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="25" data-o="0">
+              <img src="img/clientes/koda-labs.png" alt="Koda Labs" loading="lazy" style="height: 50%">
+              <small class="logo-cliente__nome">Koda Labs</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="30" data-o="0">
+              <img src="img/clientes/igreen-energy.png" alt="iGreen Energy" loading="lazy">
+              <small class="logo-cliente__nome">iGreen Energy</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="20" data-o="0">
+              <span class="logo-cliente__texto">CSG<b>CONSULTORIA</b></span>
+              <small class="logo-cliente__nome">CSG Consultoria</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="25" data-o="0">
+              <img src="img/clientes/pro-carpentry.png" alt="Pro Carpentry & Co." loading="lazy" style="height: 50%">
+              <small class="logo-cliente__nome">Pro Carpentry &amp; Co.</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="30" data-o="0">
+              <img src="img/clientes/jdle.png" alt="JDLE Construindo Sonhos" loading="lazy" class="logo-cliente__img--wide" style="width: 42%">
+              <small class="logo-cliente__nome">JDLE Construindo Sonhos</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="20" data-o="0">
+              <img src="img/clientes/dra-natalia-tavares.png" alt="Dra. Natália Tavares" loading="lazy" class="logo-cliente__img--wide" style="width: 46%">
+              <small class="logo-cliente__nome">Dra. Natália Tavares</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="25" data-o="0">
+              <img src="img/clientes/sinc-fotografia.png" alt="SINC Fotografia" loading="lazy" style="height: 42%">
+              <small class="logo-cliente__nome">SINC Fotografia</small>
+            </div>
+            <div class="logo-cliente" data-fx="slideUp" data-v="30" data-p="30" data-o="0">
+              <img src="img/clientes/alem-da-portaria.png" alt="Além da Portaria Podcast" loading="lazy" style="height: 62%">
+              <small class="logo-cliente__nome">Além da Portaria</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contato" data-header="light">
+      <div class="container cta__inner">
+        <p class="cta__kicker" data-fx="slideDown" data-v="100" data-p="40">bora tirar sua marca do lugar?</p>
+        <h2 data-fx="slideUp" data-v="40" data-p="30">Vamos criar<br><em>juntos</em><span>_</span></h2>
+        <a href="https://wa.me/5516997516125?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Grid%20Company" target="_blank" rel="noopener" class="btn-cta" data-fx="slideUp" data-v="100" data-p="20">
+          <i class="fa-brands fa-whatsapp"></i> FALE COM A GRID
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" data-header="dark">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#topo" class="footer__logo">
+          <img src="img/logo-grid-mark-dark.png" alt="">
+          <span>GRID<br>COMPANY</span>
+        </a>
+        <a href="https://wa.me/5516997516125?text=Ol%C3%A1,%20gostaria%20de%20falar%20com%20a%20Grid%20Company" target="_blank" rel="noopener" class="btn-footer">Fale Conosco <i class="fa-solid fa-arrow-right-long"></i></a>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <p class="footer__label">Onde estamos</p>
+          <p>Ribeirão Preto — SP<br>Atendemos todo o Brasil</p>
+        </div>
+        <div>
+          <p class="footer__label">Contato</p>
+          <p><a href="https://wa.me/5516997516125" target="_blank" rel="noopener" class="h-letter">(16) 99751-6125</a></p>
+          <p><a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" class="h-letter">@grid.companybr</a></p>
+        </div>
+        <div>
+          <p class="footer__label">Navegação</p>
+          <ul class="footer__menu">
+            <li><a href="#topo">Home</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#equipe">Equipe</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer__social">
+          <a href="https://wa.me/5516997516125" target="_blank" rel="noopener" aria-label="WhatsApp" class="hover-opacity"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/grid.companybr/" target="_blank" rel="noopener" aria-label="Instagram" class="hover-opacity"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <table class="info-row info-row--footer">
+        <tr>
+          <td>@GRID.COMPANYBR</td>
+          <td class="font-serif">'26</td>
+          <td>AUDIOVISUAL_&amp;_MARKETING</td>
+          <td>21º10'39"S 47º48'37"W</td>
+        </tr>
+      </table>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Grid Company. Todos os direitos reservados.</p>
+        <a href="#" class="h-letter">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
